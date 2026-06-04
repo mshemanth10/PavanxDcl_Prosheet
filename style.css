@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#050816;
+    color:white;
+    font-family:Arial,sans-serif;
+    padding-top: 80px;
+}
+
+.nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+    background-color: #050816;
+
+    box-sizing: border-box;
+    z-index: 1000;
+}
+.logo h1{
+    color:#8b5cf6;
+    font-size: 20px;
+    position: fixed;
+}
+.logo span{
+    color: aliceblue;
+}
+
+.pro a{
+    text-decoration: none;
+    color: #8b5cf6;
+    border: 1px solid #8b5cf6;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.live{
+    text-align:center;
+    margin-top:40px;
+}
+
+.live h3{
+    display:inline-block;
+    border:1px solid cyan;
+    color:cyan;
+    padding:10px 20px;
+    border-radius:20px;
+    font-size: 12x;
+}
+
+.heading{
+    text-align:center;
+    margin-top:40px;
+   
+}
+
+.heading h1{
+    font-size:100px;
+     font-family: 'Poppins', sans-serif;
+}
+
+.heading span{
+    color:#8b5cf6;
+
+}
+
+.algo{
+    color:cyan;
+}
+
+.content{
+    text-align:center;
+    color:lightgray;
+    margin-top:20px;
+    line-height:25px;
+    font-size: 15px;
+}
+
+.btn{
+    text-align:center;
+    margin-top:40px;
+}
+
+.btn a{
+    text-decoration:none;
+    background:#8b5cf6;
+    color:white;
+    padding:18px 35px;
+    border-radius:10px;
+}
+
+.achieve{
+    width:70%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-around;
+    background:#111827;
+    padding:40px;
+    border-radius:15px;
+}
+
+.achieve h1{
+    color:#8b5cf6;
+    text-align:center;
+}
+
+.achieve p{
+    color:gray;
+    text-align:center;
+    margin-top:8px;
+}
+
+.inside{
+    width:70%;
+    margin:auto;
+    margin-left: 330px;
+}
+
+.inside h1{
+    font-size:40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.inside p{
+    color:gray;
+    margin-top:10px;
+}
+
+.cards{
+    width:55%;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:6px;
+    font-size: 10px;
+}
+
+.card{
+    background:#111827;
+    padding:30px;
+    border-radius:10px;
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:gray;
+}
+
+.footer{
+    text-align:center;
+    margin:80px 0;
+    color:gray;
+    margin-bottom: 40px;
+    font-size: 12px;
+}
+
+.footer span{
+    color: #8b5cf6;
+}
